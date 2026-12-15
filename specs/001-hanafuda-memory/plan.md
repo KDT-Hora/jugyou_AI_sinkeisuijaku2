@@ -16,7 +16,7 @@
 
 **Language/Version**: C#（Unity 6000.6.4f1）
 
-**Primary Dependencies**: uGUI（TextMeshPro を含む）、Input System、Unity Test Framework、
+**Primary Dependencies**: uGUI、Input System、Unity Test Framework、
 `com.akiojin.unity-cli-bridge`（開発時のみ）
 
 **Storage**: なし（途中保存と戦績は範囲外）
@@ -55,6 +55,7 @@
 | 札の裏面、畳、和紙、木の画像は自作（スクリプトで生成） | 権利の心配がなく、配色を統一できる | 写真素材 |
 | 書体は Yuji Syuku（見出し）と Shippori Mincho（本文）。どちらも SIL OFL 1.1 | 筆文字と明朝で和風になり、埋め込みと再配布ができる | Windows 付属の書体：再配布できない |
 | 画面はすべて uGUI。札も UI の画像として扱う | 札の移動と傾き、文字、ボタンを1つの仕組みで扱える | UI Toolkit、スプライトと物理判定 |
+| 文字は uGUI の Text で表示する | TextMeshPro は追加素材の取り込み時に Unity の信頼確認で止まる。Text なら追加素材なしで同じ書体を使える | TextMeshPro |
 | 画面部品は C# から組み立てる | 差分を確認しやすく、テストから同じ画面を作れる | 手作業で配置したシーン |
 
 ## データ

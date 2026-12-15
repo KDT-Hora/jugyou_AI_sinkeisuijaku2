@@ -1,0 +1,5 @@
+{
+    "name": "Hanafuda.View",
+    "rootNamespace": "Hanafuda.View",
+    "references": ["Hanafuda.Core", "UnityEngine.UI", "Unity.InputSystem"]
+}

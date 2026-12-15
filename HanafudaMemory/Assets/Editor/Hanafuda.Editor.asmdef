@@ -1,0 +1,6 @@
+{
+    "name": "Hanafuda.Editor",
+    "rootNamespace": "Hanafuda.EditorTools",
+    "references": ["Hanafuda.Core", "Hanafuda.View"],
+    "includePlatforms": ["Editor"]
+}

@@ -17,4 +17,15 @@
 旧入力方式だけのプロジェクトでは `ProjectSettings.asset` の `activeInputHandler` も Both に変わる。
 
 ## Unity の版との対応
-README の Windows での確認済みの版は 6000.3.28f1、6000.6.8f1 など。このプロジェクトの 6000.6.4f1 そのものは記載がない。
+Unity 6000.6.4f1 と unity-cli 0.22.0 の組み合わせで、接続・テスト・撮影・入力の再現が動くことを確認した（2026-12-15）。
+
+## つまずきと対処
+- PlayMode テスト：`unity-cli test --mode playmode` は `UNAUTHORIZED` で失敗した。
+  `unity-cli raw run_tests --json '{"testMode":"PlayMode"}'` で始め、`unity-cli raw get_test_status --json '{}'` で結果を見る。
+- EditMode テスト：絞り込まないとブリッジ付属のテストも動く。付属のゲームパッドのテストは失敗することがあり、ゲームとは関係ない。
+  `unity-cli test --mode editmode --filter Hanafuda.Tests` で自分のテストだけを動かす。
+- 応答が無いとき：Unity に確認画面が出て止まっていることがある。エディタの画面を見る。
+- TextMeshPro の必須素材（TMP Essential Resources）：取り込むと「Unofficial Unity source」の確認で止まるため、使っていない。
+  文字は uGUI の `Text` で表示する。
+- 画面の撮影：先に `UnityEditor.PlayModeWindow.SetCustomRenderingResolution(1920,1080,"FHD")` を `unity-cli editor eval` で
+  実行する。しないと、エディタの小さい表示を引き伸ばした画像になる。

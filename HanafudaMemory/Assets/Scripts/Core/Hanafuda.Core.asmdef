@@ -1,0 +1,6 @@
+{
+    "name": "Hanafuda.Core",
+    "rootNamespace": "Hanafuda.Core",
+    "noEngineReferences": true,
+    "autoReferenced": true
+}

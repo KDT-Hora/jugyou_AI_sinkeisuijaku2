@@ -59,7 +59,7 @@
 
 - [X] T029 素材の作者名と利用条件の表示を `U/Scripts/View/TitleView.cs` に追加する
 - [X] T030 1920×1080 と 1280×720 で全画面を撮影し、隠れ・切れ・重なりを `U/Scripts/View/` で直す
-- [ ] T031 Windows 用にビルドし、起動と対戦の開始を確認する（出力先 `HanafudaMemory/Builds/`、git 管理外） — ビルドと exe の起動は確認済み。残りは exe 上での対戦の開始（手で確認する）
+- [X] T031 Windows 用にビルドし、起動と対戦の開始を確認する（出力先 `HanafudaMemory/Builds/`、git 管理外）
 - [X] T032 起動方法と操作を `README.md` に書き、`docs/unity-cli-setup.md` を実際の結果で更新する
 
 ## Dependencies
